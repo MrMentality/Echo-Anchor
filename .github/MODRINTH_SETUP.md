@@ -45,7 +45,7 @@ existing tag. Do **not** rerun **Release** or create a duplicate GitHub tag.
 2. Copy your real **project ID or project slug**. On the GitHub repository go to
    **Settings → Secrets and variables → Actions → Variables → New repository variable**,
    and save it under the exact name **`MODRINTH_PROJECT_ID`**.
-   Direct link: https://github.com/sqwiziiy/Echo-Anchor/settings/variables/actions
+   Direct link: https://github.com/MrMentality/Echo-Anchor/settings/variables/actions
 3. Create a Modrinth personal access token in your
    [Modrinth account settings](https://modrinth.com/settings/account).
    It must have **`VERSION_CREATE`** permission for version uploads.
@@ -53,11 +53,11 @@ existing tag. Do **not** rerun **Release** or create a duplicate GitHub tag.
    workflow YAML, discussions, screenshots or chat.
 4. In GitHub **Settings → Secrets and variables → Actions → Secrets → New repository secret**,
    store the token as **`MODRINTH_TOKEN`**.
-   Direct link: https://github.com/sqwiziiy/Echo-Anchor/settings/secrets/actions
+   Direct link: https://github.com/MrMentality/Echo-Anchor/settings/secrets/actions
 
 ## Every new beta release
 
-Open [**Actions → Release**](https://github.com/sqwiziiy/Echo-Anchor/actions/workflows/release.yml),
+Open [**Actions → Release**](https://github.com/MrMentality/Echo-Anchor/actions/workflows/release.yml),
 choose **Run workflow** from `main`. The workflow tests/builds the tagged
 version, creates a GitHub prerelease and attaches its JAR and SHA256, then calls
 `.github/scripts/publish_modrinth.py` to create the **same version** on the
@@ -69,7 +69,7 @@ Modrinth. Ordinary pushes to `main` never publish releases.
 Adding a GitHub secret does not automatically rerun old workflows, and the
 normal `Release` workflow refuses to recreate an existing tag.
 
-Open [**Actions → Sync Modrinth**](https://github.com/sqwiziiy/Echo-Anchor/actions/workflows/modrinth-sync.yml),
+Open [**Actions → Sync Modrinth**](https://github.com/MrMentality/Echo-Anchor/actions/workflows/modrinth-sync.yml),
 choose **Run workflow**, select `main`, and enter the **existing** release tag
 (e.g. `v2.0.0-beta.5`). This workflow checks out the matching tag, downloads
 the exact release JAR and checksum from GitHub, validates both and syncs to

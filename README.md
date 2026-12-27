@@ -11,7 +11,7 @@
 
 **Echo Anchor** is a time-rewind mod for **Minecraft Java 26.3 (Fabric)**. Craft an ancient artifact using amethyst and an Echo Shard, record up to 16 seconds of movement, and retrace your steps in reverse. When you return, a translucent projection of your player replays the route you took.
 
-[Releases](https://github.com/sqwiziiy/Echo-Anchor/releases) · [Features](#features) · [How to use](#how-to-use) · [Crafting](#crafting) · [Installation](#installation) · [Report a bug](https://github.com/sqwiziiy/Echo-Anchor/issues)
+[Releases](https://github.com/MrMentality/Echo-Anchor/releases) · [Features](#features) · [How to use](#how-to-use) · [Crafting](#crafting) · [Installation](#installation) · [Report a bug](https://github.com/MrMentality/Echo-Anchor/issues)
 
 ## Features
 
@@ -109,7 +109,7 @@ C O C
 
 1. Install Fabric Loader for Minecraft 26.3.
 2. Install **Fabric API 0.165.0+26.3**.
-3. Download Echo Anchor from [GitHub Releases](https://github.com/sqwiziiy/Echo-Anchor/releases) when a release is available.
+3. Download Echo Anchor from [GitHub Releases](https://github.com/MrMentality/Echo-Anchor/releases) when a release is available.
 4. Put the Echo Anchor JAR in the `mods/` directory, alongside Fabric API. Install on **both client and server** for multiplayer.
 5. Remove older Echo Anchor JARs before starting Minecraft. Back up worlds before updating a beta build.
 
@@ -117,7 +117,7 @@ JEI is **optional**; MCPFabric is a development/test tool, not a required depend
 
 ## Compatibility and beta status
 
-The current source is **2.0.0-beta.5 for Minecraft 26.3 only**. Check the [Releases page](https://github.com/sqwiziiy/Echo-Anchor/releases) for downloadable builds; until a release is available, you can build from source.
+The current source is **2.0.0-beta.5 for Minecraft 26.3 only**. Check the [Releases page](https://github.com/MrMentality/Echo-Anchor/releases) for downloadable builds; until a release is available, you can build from source.
 
 | Feature / environment | Status |
 | --- | --- |
@@ -129,7 +129,7 @@ The current source is **2.0.0-beta.5 for Minecraft 26.3 only**. Check the [Relea
 | Sodium / Iris / shader packs | **Not verified** |
 | Minecraft 1.21.11 / 1.21.1 / 1.20.1 | **Not supported yet** |
 
-This is a **beta**, not a stable 1.0 release. Please use a backup/test world and report reproducible bugs in [Issues](https://github.com/sqwiziiy/Echo-Anchor/issues).
+This is a **beta**, not a stable 1.0 release. Please use a backup/test world and report reproducible bugs in [Issues](https://github.com/MrMentality/Echo-Anchor/issues).
 
 ## Build from source
 
@@ -147,7 +147,7 @@ The distributable JAR is staged in `dist/`. To create a new beta tag and GitHub 
 
 ## Credits and license
 
-**Project direction and gameplay testing:** [sqwiziiy](https://github.com/sqwiziiy).
+**Project direction and gameplay testing:** [sqwiziiy](https://github.com/MrMentality).
 
 **Development disclosure:** significant portions of the implementation and procedural game assets were created with the assistance of OpenAI Codex under the project author's direction, testing and review.
 

@@ -25,4 +25,4 @@ An early **Fabric 26.3** beta of a player movement-rewind mod.
 
 **Development disclosure:** Code implementation and procedural assets were developed with substantial assistance from OpenAI Codex under the direction, review and gameplay testing of sqwiziiy.
 
-**License:** [GPL-3.0-only](https://github.com/sqwiziiy/Echo-Anchor/blob/main/LICENSE).
+**License:** [GPL-3.0-only](https://github.com/MrMentality/Echo-Anchor/blob/main/LICENSE).

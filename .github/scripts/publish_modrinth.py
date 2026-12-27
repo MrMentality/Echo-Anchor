@@ -81,7 +81,7 @@ if status == 200:
 metadata = {
     "name": f"Echo Anchor {version}",
     "version_number": version,
-    "changelog": f"See https://github.com/sqwiziiy/Echo-Anchor/releases/tag/{tag}",
+    "changelog": f"See https://github.com/MrMentality/Echo-Anchor/releases/tag/{tag}",
     "dependencies": [{"project_id": "P7dR8mSH", "dependency_type": "required"}],
     "game_versions": ["26.3"],
     "version_type": "beta" if "-" in version else "release",
